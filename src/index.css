@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --teal-700: #0a3b33;
+  --teal-600: #0f5347;
+  --teal-500: #14705f;
+  --teal-400: #1a8e78;
+  --teal-300: #22a890;
+  --teal-200: #3dc8ad;
+  --teal-100: #6bdcc3;
+
+  --bg:        #07100e;
+  --surface-1: #0c1815;
+  --surface-2: #11201c;
+  --surface-3: #172b26;
+  --surface-4: #1f3833;
+  --border:    #1e352f;
+  --border-strong: #2a4a43;
+
+  --text-1: #e6f5ef;
+  --text-2: #a9bdb6;
+  --text-3: #6e8580;
+  --text-4: #4d6661;
+
+  --warning: #d99340;
+  --warning-bg: rgba(217, 147, 64, 0.14);
+  --danger:  #e25c4a;
+  --danger-bg: rgba(226, 92, 74, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.45), 0 6px 14px rgba(0, 0, 0, 0.3);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(34, 168, 144, 0.10), transparent 60%),
+    radial-gradient(800px 500px at -10% 110%, rgba(34, 168, 144, 0.08), transparent 60%),
+    var(--bg);
+  color: var(--text-1);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.45;
+}
+
+#root { min-height: 100vh; }
+
+button { font-family: inherit; }

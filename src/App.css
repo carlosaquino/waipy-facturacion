@@ -1,0 +1,61 @@
+#root {
+  min-height: 100vh;
+}
+
+/* Responsive layout */
+@media (max-width: 1080px) {
+  .app-layout {
+    grid-template-columns: 1fr !important;
+  }
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .cards-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Card hover effect */
+.month-card:hover {
+  border-color: var(--border-strong) !important;
+  box-shadow: var(--shadow-md) !important;
+  transform: translateY(-1px) !important;
+}
+
+.month-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--teal-400);
+  opacity: 0;
+  transition: opacity .15s;
+}
+.month-card:hover::before {
+  opacity: 1;
+}
+
+/* Input focus styles */
+.input-wrap:focus-within {
+  border-color: var(--teal-300) !important;
+  background: var(--surface-2) !important;
+  box-shadow: 0 0 0 4px rgba(34, 168, 144, 0.15) !important;
+}
+
+/* Button hover */
+button.btn-primary:hover {
+  background: var(--teal-300) !important;
+}
+
+button.btn-ghost:hover {
+  border-color: var(--teal-400) !important;
+  color: var(--teal-200) !important;
+  background: var(--surface-4) !important;
+}
+
+button:active {
+  transform: translateY(1px);
+}
